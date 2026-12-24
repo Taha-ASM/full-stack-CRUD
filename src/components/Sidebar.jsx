@@ -1,6 +1,6 @@
 function Sidebar() {
   return (
-    <aside className="py-5 flex flex-col justify-between strickt top-0 h-screen w-70 bg-[rgb(15_16_21)]">
+    <aside className="py-5 flex flex-col justify-between top-0 h-screen w-70 bg-[rgb(15_16_21)]">
       <div className="flex flex-col gap-5 text-white">
         <div className="border-b border-gray-800 w-full pb-5">
           <div className="flex items-center gap-4 px-5">

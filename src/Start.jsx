@@ -1,5 +1,6 @@
 import Login from "./pages/Login";
 import Sidebar from "./components/Sidebar";
+import Feed from "./pages/Feed";
 import { Routes, Route } from "react-router";
 
 function Start() {
@@ -10,7 +11,7 @@ function Start() {
 
     //   </Route>
     // </Routes>
-    <Sidebar />
+    <Feed />
   );
 }
 
