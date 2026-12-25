@@ -77,7 +77,10 @@ function Sidebar() {
           </a>
         </div>
         <div className="mx-5 flex flex-col gap-1 font-bold text-[rgb(161_161_170)]">
-          <a href="/Feed" className="transition-colors flex items-center gap-3 hover:bg-[#5b21b6]/20 hover:border-[#6366f1]/25 hover:text-[#a5b4fc] p-4 rounded-xl cursor-pointer">
+          <a
+            href="/Feed"
+            className="transition-colors flex items-center gap-3 hover:bg-[#5b21b6]/20 hover:border-[#6366f1]/25 hover:text-[#a5b4fc] p-4 rounded-xl cursor-pointer"
+          >
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
@@ -94,7 +97,10 @@ function Sidebar() {
             </svg>
             All Notes Feed
           </a>
-          <a href="/Notes" className="transition-colors flex items-center gap-3 hover:bg-[#5b21b6]/20 hover:border-[#6366f1]/25 hover:text-[#a5b4fc] p-4 rounded-xl cursor-pointer">
+          <a
+            href="/Notes"
+            className="transition-colors flex items-center gap-3 hover:bg-[#5b21b6]/20 hover:border-[#6366f1]/25 hover:text-[#a5b4fc] p-4 rounded-xl cursor-pointer"
+          >
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
@@ -114,7 +120,10 @@ function Sidebar() {
             </svg>
             My Notes
           </a>
-          <a href="/Account" className="transition-colors flex items-center gap-3 hover:bg-[#5b21b6]/20 hover:border-[#6366f1]/25 hover:text-[#a5b4fc] p-4 rounded-xl cursor-pointer">
+          <a
+            href="/Account"
+            className="transition-colors flex items-center gap-3 hover:bg-[#5b21b6]/20 hover:border-[#6366f1]/25 hover:text-[#a5b4fc] p-4 rounded-xl cursor-pointer"
+          >
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
@@ -155,7 +164,7 @@ function Sidebar() {
         <div className="flex flex-col gap-3 bg-[#0e0e13] border border-gray-800 rounded-xl py-5">
           <div className="flex items-center gap-5 px-5">
             <div className="bg-[#5b21b6]/20 border border-[#6366f1]/25 text-white p-2 px-4 rounded-full">
-              T
+              AD
             </div>
             <h6 className="font-bold flex flex-col text-white text-md">
               Admin
