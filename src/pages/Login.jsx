@@ -116,7 +116,7 @@ function Login() {
             Quick UI Preview
           </p>
           <div className="flex gap-10">
-            <button className="flex items-center justify-center gap-2 text-sm px-10 py-2 rounded-xl bg-[#160b29] border border-[#a855f7]/20 text-[#e9d5ff] hover:bg-[#2e1065]/80 hover:border-[#c084fc] cursor-pointer">
+            <a className="flex items-center justify-center gap-2 text-sm px-10 py-2 rounded-xl bg-[#160b29] border border-[#a855f7]/20 text-[#e9d5ff] hover:bg-[#2e1065]/80 hover:border-[#c084fc]">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 24 24"
@@ -129,9 +129,12 @@ function Login() {
               >
                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
               </svg>
-              <a href="#">Enter as Admin</a>
-            </button>
-            <button className="flex items-center justify-center gap-2  text-sm px-10 py-2 rounded-xl bg-[#160b29] border border-[#a855f7]/20 text-[#e9d5ff] hover:bg-[#2e1065]/80 hover:border-[#c084fc] cursor-pointer">
+              Enter as Admin
+            </a>
+            <a
+              href="/Feed"
+              className="flex items-center justify-center gap-2  text-sm px-10 py-2 rounded-xl bg-[#160b29] border border-[#a855f7]/20 text-[#e9d5ff] hover:bg-[#2e1065]/80 hover:border-[#c084fc]"
+            >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 24 24"
@@ -146,8 +149,8 @@ function Login() {
                 <circle cx="9" cy="7" r="4" />
                 <polyline points="16 11 18 13 22 9" />
               </svg>
-              <a href="#">Enter as User</a>
-            </button>
+              Enter as User
+            </a>
           </div>
           <p className="text-gray-500">
             Demo accounts: <span className="text-gray-300">admin</span>,{" "}

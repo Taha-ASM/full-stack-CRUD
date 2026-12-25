@@ -1,9 +1,9 @@
 function Sidebar() {
   return (
-    <aside className="py-5 flex flex-col justify-between top-0 h-screen w-70 bg-[rgb(15_16_21)]">
+    <aside className="py-5 flex flex-col justify-between top-0 h-screen w-70 bg-[rgb(15,16,21)]">
       <div className="flex flex-col gap-5 text-white">
         <div className="border-b border-gray-800 w-full pb-5">
-          <div className="flex items-center gap-4 px-5">
+          <a href="/Login" className="flex items-center gap-4 px-5">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 120 120"
@@ -74,10 +74,10 @@ function Sidebar() {
                 Notes Platform
               </span>
             </h3>
-          </div>
+          </a>
         </div>
         <div className="mx-5 flex flex-col gap-1 font-bold text-[rgb(161_161_170)]">
-          <button className="transition-colors flex items-center gap-3 hover:bg-[#5b21b6]/20 hover:border-[#6366f1]/25 hover:text-[#a5b4fc] p-4 rounded-xl cursor-pointer">
+          <a href="/Feed" className="transition-colors flex items-center gap-3 hover:bg-[#5b21b6]/20 hover:border-[#6366f1]/25 hover:text-[#a5b4fc] p-4 rounded-xl cursor-pointer">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
@@ -92,9 +92,9 @@ function Sidebar() {
               <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
               <path d="M2 12h20" />
             </svg>
-            <a href="#">All Notes Feed</a>
-          </button>
-          <button className="transition-colors flex items-center gap-3 hover:bg-[#5b21b6]/20 hover:border-[#6366f1]/25 hover:text-[#a5b4fc] p-4 rounded-xl cursor-pointer">
+            All Notes Feed
+          </a>
+          <a href="/Notes" className="transition-colors flex items-center gap-3 hover:bg-[#5b21b6]/20 hover:border-[#6366f1]/25 hover:text-[#a5b4fc] p-4 rounded-xl cursor-pointer">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
@@ -112,9 +112,9 @@ function Sidebar() {
               <path d="M8 14h8" />
               <path d="M8 18h5" />
             </svg>
-            <a href="#">My Notes</a>
-          </button>
-          <button className="transition-colors flex items-center gap-3 hover:bg-[#5b21b6]/20 hover:border-[#6366f1]/25 hover:text-[#a5b4fc] p-4 rounded-xl cursor-pointer">
+            My Notes
+          </a>
+          <a href="/Account" className="transition-colors flex items-center gap-3 hover:bg-[#5b21b6]/20 hover:border-[#6366f1]/25 hover:text-[#a5b4fc] p-4 rounded-xl cursor-pointer">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
@@ -128,8 +128,8 @@ function Sidebar() {
               <circle cx="12" cy="12" r="3" />
               <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
             </svg>
-            <a href="#">Account Settings</a>
-          </button>
+            Account Settings
+          </a>
         </div>
         <div className="mx-5 flex flex-col gap-2 border-t border-gray-800 font-bold text-[rgb(161_161_170)]">
           <p className="text-sm pt-3 text-gray-600">ADMINISTATION</p>
@@ -152,9 +152,11 @@ function Sidebar() {
         </div>
       </div>
       <div className="mx-5 pt-5 border-t border-gray-800 pb-5">
-        <div className="flex flex-col gap-2 bg-[#0e0e13] border border-gray-800 rounded-xl py-5">
-          <div className="flex items-center gap-3 px-5">
-            <div className="bg-[#5b21b6]/20 border border-[#6366f1]/25 text-white p-3 px-5 rounded-full">T</div>
+        <div className="flex flex-col gap-3 bg-[#0e0e13] border border-gray-800 rounded-xl py-5">
+          <div className="flex items-center gap-5 px-5">
+            <div className="bg-[#5b21b6]/20 border border-[#6366f1]/25 text-white p-2 px-4 rounded-full">
+              T
+            </div>
             <h6 className="font-bold flex flex-col text-white text-md">
               Admin
               <p className="bg-[#5b21b6]/20 border border-[#6366f1]/25 text-center rounded-xl font-light px-3 py-1 text-xs">
@@ -162,7 +164,10 @@ function Sidebar() {
               </p>
             </h6>
           </div>
-          <button className="group border transition-colors flex items-center justify-center gap-2 border-zinc-800 mx-4 rounded-xl text-[rgb(161_161_170)] py-2 cursor-pointer hover:bg-red-500 hover:border-red-500 hover:text-white">
+          <a
+            href="/Login"
+            className="group border transition-colors flex items-center justify-center gap-2 border-zinc-800 mx-4 rounded-xl text-[rgb(161_161_170)] py-2 cursor-pointer hover:bg-red-500 hover:border-red-500 hover:text-white"
+          >
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
@@ -177,8 +182,8 @@ function Sidebar() {
               <polyline points="16 17 21 12 16 7" />
               <line x1="21" y1="12" x2="9" y2="12" />
             </svg>
-            <a href="#">Sign Out</a>
-          </button>
+            Sign Out
+          </a>
         </div>
       </div>
     </aside>
