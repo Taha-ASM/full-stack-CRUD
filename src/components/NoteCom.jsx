@@ -1,10 +1,17 @@
 import { useState } from "react";
 
-function NoteCom() {
+function NoteCom({ onPost }) {
   const [note, setNote] = useState("");
   const maxLength = 1000;
+
+  function handlePost() {
+    if (!note.trim()) return;
+    onPost(note.trim());
+    setNote("");
+  }
+
   return (
-    <main className="flex-1 py-10 mx-50 text-white">
+    <main className="py-10 mx-50 text-white">
       <div className="flex items-center justify-between">
         <div className="flex flex-col gap-1">
           <h1 className="font-bold text-3xl">My Notes</h1>
@@ -14,7 +21,7 @@ function NoteCom() {
           </p>
         </div>
 
-        <label className="flex items-center gap-3 rounded-xl border border-[#5A94FF]/20 bg-[#111B35] px-4 py-2 text-[#94A3B8] focus-within:border-[#5A94FF] focus-within:ring-2 focus-within:ring-[#5A94FF]/20 transition-all">
+        <label className="flex items-center gap-3 rounded-xl border border-[#5A94FF]/20 bg-[#111B35] px-4 py-2 text-[#94A3B8] focus-within:border-[#5A94FF]">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 24 24"
@@ -28,7 +35,6 @@ function NoteCom() {
             <circle cx="11" cy="11" r="8" />
             <line x1="21" y1="21" x2="16.65" y2="16.65" />
           </svg>
-
           <input
             type="search"
             placeholder="Search notes or authors..."
@@ -61,7 +67,11 @@ function NoteCom() {
               {note.length} / {maxLength} characters
             </p>
 
-            <button className="flex items-center gap-3 bg-gradient-to-r from-[#2563EB] to-[#5A94FF] hover:from-[#3478ED] hover:to-[#22D3EE] shadow-lg shadow-blue-500/20 px-4 py-2 rounded-xl cursor-pointer transition-all duration-300">
+            <button
+              type="button"
+              onClick={handlePost}
+              className="flex items-center gap-3 bg-gradient-to-r from-[#2563EB] to-[#5A94FF] hover:from-[#3478ED] hover:to-[#22D3EE] shadow-lg shadow-blue-500/20 px-4 py-2 rounded-xl cursor-pointer transition-all duration-300"
+            >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 24 24"
@@ -75,8 +85,7 @@ function NoteCom() {
                 <line x1="22" y1="2" x2="11" y2="13" />
                 <polygon points="22 2 15 22 11 13 2 9 22 2" />
               </svg>
-
-              <a href="">Post Note</a>
+              Post Note
             </button>
           </div>
         </label>

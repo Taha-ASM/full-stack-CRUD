@@ -1,8 +1,13 @@
 import { useState } from "react";
 
-function FeedCom() {
+function FeedCom({ onPost }) {
   const [note, setNote] = useState("");
   const maxLength = 1000;
+  function handlePost() {
+    if (!note.trim()) return;
+    onPost(note.trim());
+    setNote("");
+  }
   return (
     <main className="py-10 mx-50 text-white">
       <div className="flex items-center justify-between">
@@ -60,7 +65,11 @@ function FeedCom() {
               {note.length} / {maxLength} characters
             </p>
 
-            <button className="flex items-center gap-3 bg-gradient-to-r from-[#2563EB] to-[#5A94FF] hover:from-[#3478ED] hover:to-[#22D3EE] shadow-lg shadow-blue-500/20 px-4 py-2 rounded-xl cursor-pointer transition-all duration-300">
+            <button
+              type="button"
+              onClick={handlePost}
+              className="flex items-center gap-3 bg-gradient-to-r from-[#2563EB] to-[#5A94FF] hover:from-[#3478ED] hover:to-[#22D3EE] shadow-lg shadow-blue-500/20 px-4 py-2 rounded-xl cursor-pointer transition-all duration-300"
+            >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 24 24"
@@ -74,8 +83,7 @@ function FeedCom() {
                 <line x1="22" y1="2" x2="11" y2="13" />
                 <polygon points="22 2 15 22 11 13 2 9 22 2" />
               </svg>
-
-              <a href="">Post Note</a>
+              Post Note
             </button>
           </div>
         </label>

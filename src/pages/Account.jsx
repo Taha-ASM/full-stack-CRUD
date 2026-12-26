@@ -2,10 +2,9 @@ import Sidebar from "../components/Sidebar";
 
 function Account() {
   return (
-    <div className="flex h-screen bg-[#080D1C]">
+    <div className="ml-70 min-h-screen bg-[#080D1C] bg-[radial-gradient(ellipse_at_top_right,rgba(37,99,235,0.12),transparent_45%),radial-gradient(ellipse_at_bottom_left,rgba(124,58,237,0.10),transparent_45%)]">
       <Sidebar />
-
-      <main className="ml-[400px] mt-10 mr-10 w-full max-w-3xl min-w-0 bg-[#080D1C] text-white">
+      <main className="mx-50 py-10 text-white">
         <h1 className="font-bold text-xl">Account Settings</h1>
 
         <p className="text-[#94A3B8] leading-10">
