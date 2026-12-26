@@ -1,6 +1,13 @@
 import logo from "../assets/logo.svg";
+import { useNavigate } from "react-router";
 
 function Login() {
+  const navigate = useNavigate();
+
+  function enterAs(role) {
+    localStorage.setItem("role", role);
+    navigate("/Feed");
+  }
   return (
     <div className="flex items-center justify-center h-screen bg-[#090E18] bg-[radial-gradient(circle_at_center,rgba(90,148,255,0.15)_0%,transparent_65%)] text-white">
       <div className="flex flex-col justify-evenly bg-[#111B2B]/90 border border-white/10 w-xl h-3/4 rounded-xl">
@@ -56,23 +63,16 @@ function Login() {
             Quick UI Preview
           </p>
           <div className="flex gap-10">
-            <a className="flex items-center justify-center gap-2 text-sm px-10 py-2 rounded-xl bg-gradient-to-r from-[#172554] to-[#312E81] border border-[#5A94FF]/30 text-[#BFDBFE] hover:from-[#1D4ED8] hover:to-[#4338CA] hover:border-[#8BB5FF] transition-all duration-300 cursor-pointer">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="#c084fc"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                class="w-4 h-4"
-              >
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-              </svg>
+            <button
+              type="button"
+              onClick={() => enterAs("admin")}
+              className="flex items-center justify-center gap-2 text-sm px-10 py-2 rounded-xl bg-gradient-to-r from-[#172554] to-[#312E81] border border-[#5A94FF]/30 text-[#BFDBFE] cursor-pointer"
+            >
               Enter as Admin
-            </a>
-            <a
-              href="/Feed"
+            </button>
+            <button
+              type="button"
+              onClick={() => enterAs("User")}
               className="flex items-center justify-center gap-2 text-sm px-10 py-2 rounded-xl bg-gradient-to-r from-[#164E63] to-[#134E4A] border border-[#22D3EE]/30 text-[#A5F3FC] hover:from-[#0E7490] hover:to-[#0F766E] hover:border-[#67E8F9] transition-all duration-300"
             >
               <svg
@@ -90,7 +90,7 @@ function Login() {
                 <polyline points="16 11 18 13 22 9" />
               </svg>
               Enter as User
-            </a>
+            </button>
           </div>
           <p className="text-gray-500">
             Demo accounts: <span className="text-gray-300">admin</span>,{" "}
