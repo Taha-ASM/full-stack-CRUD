@@ -89,7 +89,7 @@ function Sidebar() {
           <div className="mx-5 flex flex-col gap-2 border-t border-[#5A94FF]/15 font-bold text-[#94A3B8]">
             <p className="text-sm pt-3 text-[#64748B]">ADMINISTRATION</p>
             <a
-              to="/Admin"
+              href="/Admin"
               className="transition-all flex items-center gap-3 hover:bg-[#7C3AED]/15 hover:border-[#A78BFA]/25 hover:text-[#C4B5FD] border border-transparent p-4 rounded-xl cursor-pointer"
             >
               <svg
@@ -105,7 +105,7 @@ function Sidebar() {
                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
                 <polyline points="9 12 11 14 15 10" />
               </svg>
-              <a href="#">Admin Dashboard</a>
+              Admin Dashboard
             </a>
           </div>
         )}
