@@ -2,54 +2,66 @@ import Sidebar from "../components/Sidebar";
 
 function Account() {
   return (
-    <div className="flex h-screen bg-[#0e0e13]">
+    <div className="flex h-screen bg-[#080D1C]">
       <Sidebar />
-      <main className="flex-1 min-w-0 overflow-y-auto bg-[#0e0e13] text-white mx-30 mt-10 max-w-3xl">
+
+      <main className="ml-[400px] mt-10 mr-10 w-full max-w-3xl min-w-0 bg-[#080D1C] text-white">
         <h1 className="font-bold text-xl">Account Settings</h1>
-        <p className="text-gray-500 leading-10">
+
+        <p className="text-[#94A3B8] leading-10">
           Manage your profile and update your password.
         </p>
-        <div className="flex flex-col gap-7 bg-[rgb(15,16,21)] mt-5 border border-[rgb(39,39,42)] rounded-xl px-10 py-7">
-          <div className="border-b border-gray-800 flex flex-col pb-6">
+
+        <div className="flex flex-col gap-7 bg-[#111B35] mt-5 border border-[#5A94FF]/15 rounded-xl px-10 py-7 shadow-lg shadow-blue-950/20">
+          <div className="border-b border-[#5A94FF]/15 flex flex-col pb-6">
             <div className="flex items-center gap-5 px-5">
-              <div className="bg-[#5b21b6]/20 border border-[#6366f1]/25 text-white p-2 px-4 rounded-full">
+              <div className="bg-gradient-to-br from-[#2563EB] to-[#7C3AED] border border-[#8BB5FF]/30 text-white p-2 px-4 rounded-full shadow-lg shadow-blue-500/20">
                 T
               </div>
+
               <h6 className="font-bold flex flex-col text-white text-md">
-                User
-                <p className="bg-[#5f5f5f]/20 border border-[#1b1b1b]/25 text-center rounded-xl font-light px-3 py-1 text-xs">
+                Tinfo
+                <p className="bg-[#22D3EE]/10 border border-[#22D3EE]/25 text-[#67E8F9] text-center rounded-xl font-light px-3 py-1 text-xs">
                   User
                 </p>
               </h6>
             </div>
           </div>
+
           <div className="flex flex-col gap-8 px-5 py-2">
             <h1 className="font-bold text-xl">Change Password</h1>
+
             <label className="flex flex-col gap-2">
-              <p className="text-sm">Current Password</p>
+              <p className="text-sm text-[#CBD5E1]">Current Password</p>
+
               <input
                 type="password"
                 placeholder="Current Password"
-                className="bg-[#0e0e13] pl-4 pr-10 py-2 rounded-xl focus:outline-none"
+                className="bg-[#080D1C] border border-[#5A94FF]/15 pl-4 pr-10 py-3 rounded-xl text-white placeholder:text-[#64748B] focus:border-[#22D3EE] focus:ring-2 focus:ring-[#22D3EE]/20 focus:outline-none transition-all"
               />
             </label>
+
             <label className="flex flex-col gap-2">
-              <p className="text-sm">New Password</p>
+              <p className="text-sm text-[#CBD5E1]">New Password</p>
+
               <input
                 type="password"
                 placeholder="Minimum 6 characters"
-                className="bg-[#0e0e13] pl-4 pr-10 py-2 rounded-xl focus:outline-none"
+                className="bg-[#080D1C] border border-[#5A94FF]/15 pl-4 pr-10 py-3 rounded-xl text-white placeholder:text-[#64748B] focus:border-[#22D3EE] focus:ring-2 focus:ring-[#22D3EE]/20 focus:outline-none transition-all"
               />
             </label>
+
             <label className="flex flex-col gap-2">
-              <p className="text-sm">Confirm New Password</p>
+              <p className="text-sm text-[#CBD5E1]">Confirm New Password</p>
+
               <input
                 type="password"
-                placeholder="Re-enter new passowrd"
-                className="bg-[#0e0e13] pl-4 pr-10 py-2 rounded-xl focus:outline-none"
+                placeholder="Re-enter new password"
+                className="bg-[#080D1C] border border-[#5A94FF]/15 pl-4 pr-10 py-3 rounded-xl text-white placeholder:text-[#64748B] focus:border-[#22D3EE] focus:ring-2 focus:ring-[#22D3EE]/20 focus:outline-none transition-all"
               />
             </label>
-            <button className="flex items-center gap-3 rounded-xl w-60 text-center px-8 py-3 cursor-pointer bg-[rgb(79,70,229)] font-bold">
+
+            <button className="flex items-center justify-center gap-3 rounded-xl w-60 text-center px-8 py-3 cursor-pointer bg-gradient-to-r from-[#2563EB] to-[#5A94FF] hover:from-[#3478ED] hover:to-[#22D3EE] shadow-lg shadow-blue-500/20 font-bold transition-all duration-300">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 24 24"
